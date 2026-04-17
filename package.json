@@ -9,16 +9,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Dilan0305/api.git"
+    "url": "git+https://github.com/dilan0305/API.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/Dilan0305/api/issues"
+    "url": "https://github.com/dilan0305/API/issues"
   },
-  "homepage": "https://github.com/Dilan0305/api#readme",
+  "homepage": "https://github.com/dilan0305/API#readme",
   "dependencies": {
     "express": "^5.2.1"
   },
